@@ -15,9 +15,7 @@ This repository provides code, weights, and notebooks related to **GloPath**, a 
 
 ## Model Weights
 
-- Due to the use of private data for pretraining, **most model weights cannot be publicly shared at this stage**.
-- We have uploaded a preliminary pretraining version of GloPath:  
-  `Code-for-GloPath/0-Models_and_weights/0-GloPath/glopath_weight_0.pth`
+- We have uploaded a preliminary pretraining version of GloPath (https://drive.google.com/file/d/18-OD26r5ywJAFA4RfyHB5tYU-9Hng0n_/view?usp=sharing).
 - Additional weights can be **shared upon request** after publication or for collaborative research.
 
 ---
